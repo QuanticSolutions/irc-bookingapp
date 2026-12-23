@@ -1,0 +1,1 @@
+import{b_ as a,c1 as m,c2 as o,c3 as h}from"./index-CPOAsT2A.js";function n({props:s,name:r,defaultTheme:u,themeId:t}){let e=a(u);return t&&(e=e[t]||e),m({theme:e,name:r,props:s})}function c({props:s,name:r}){return n({props:s,name:r,defaultTheme:o,themeId:h})}export{n as a,c as u};

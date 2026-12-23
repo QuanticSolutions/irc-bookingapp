@@ -1,0 +1,950 @@
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'body-parser.js'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:4:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'bcrypt'
+Require stack:
+- /home/quanticsols/bookingbackend/routes/auth.js
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/routes/auth.js:3:16)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/routes/auth.js',
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'bcrypt'
+Require stack:
+- /home/quanticsols/bookingbackend/routes/auth.js
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/routes/auth.js:3:16)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/routes/auth.js',
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'bcrypt'
+Require stack:
+- /home/quanticsols/bookingbackend/routes/auth.js
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/routes/auth.js:3:16)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/routes/auth.js',
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+/home/quanticsols/bookingbackend/app.js:14
+app.use(bodyParser.json());
+        ^
+
+ReferenceError: bodyParser is not defined
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:14:9)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at startApplication (/usr/local/lsws/fcgi-bin/lsnode.js:48:15)
+    at Object.<anonymous> (/usr/local/lsws/fcgi-bin/lsnode.js:16:1)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+
+Node.js v20.17.0
+/home/quanticsols/bookingbackend/app.js:14
+app.use(bodyParser.json());
+        ^
+
+ReferenceError: bodyParser is not defined
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:14:9)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at startApplication (/usr/local/lsws/fcgi-bin/lsnode.js:48:15)
+    at Object.<anonymous> (/usr/local/lsws/fcgi-bin/lsnode.js:16:1)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+
+Node.js v20.17.0
+/home/quanticsols/bookingbackend/app.js:14
+app.use(bodyParser.json());
+        ^
+
+ReferenceError: bodyParser is not defined
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:14:9)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at startApplication (/usr/local/lsws/fcgi-bin/lsnode.js:48:15)
+    at Object.<anonymous> (/usr/local/lsws/fcgi-bin/lsnode.js:16:1)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+
+Node.js v20.17.0
+/home/quanticsols/bookingbackend/app.js:14
+app.use(bodyParser.json());
+        ^
+
+ReferenceError: bodyParser is not defined
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:14:9)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at startApplication (/usr/local/lsws/fcgi-bin/lsnode.js:48:15)
+    at Object.<anonymous> (/usr/local/lsws/fcgi-bin/lsnode.js:16:1)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+
+Node.js v20.17.0
+TypeError: Cannot destructure property 'userName' of 'req.body' as it is undefined.
+    at /home/quanticsols/bookingbackend/routes/auth.js:11:13
+    at Layer.handle [as handle_request] (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at /home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/index.js:280:10)
+    at Function.handle (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/index.js:175:3)
+    at router (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/index.js:47:12)
+TypeError: Cannot destructure property 'userName' of 'req.body' as it is undefined.
+    at /home/quanticsols/bookingbackend/routes/auth.js:11:13
+    at Layer.handle [as handle_request] (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at next (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/layer.js:95:5)
+    at /home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/index.js:284:15
+    at Function.process_params (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/index.js:280:10)
+    at Function.handle (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/index.js:175:3)
+    at router (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/express/lib/router/index.js:47:12)
+/home/quanticsols/bookingbackend/routes/auth.js:34
+});
+^
+
+SyntaxError: Unexpected token '}'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:11:14)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+
+Node.js v20.17.0
+/home/quanticsols/bookingbackend/routes/auth.js:34
+});
+^
+
+SyntaxError: Unexpected token '}'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:11:14)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+
+Node.js v20.17.0
+/home/quanticsols/bookingbackend/routes/auth.js:34
+});
+^
+
+SyntaxError: Unexpected token '}'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:11:14)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+
+Node.js v20.17.0
+/home/quanticsols/bookingbackend/routes/auth.js:34
+});
+^
+
+SyntaxError: Unexpected token '}'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:11:14)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+
+Node.js v20.17.0
+/home/quanticsols/bookingbackend/routes/auth.js:34
+});
+^
+
+SyntaxError: Unexpected token '}'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:11:14)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+
+Node.js v20.17.0
+/home/quanticsols/bookingbackend/routes/auth.js:30
+        const token = jwt.sign({ id: user._id, role: user.role }, JWT_SECRET, { expiresIn: "1h" });
+                                                                  ^
+
+ReferenceError: JWT_SECRET is not defined
+    at Query.onResult (/home/quanticsols/bookingbackend/routes/auth.js:30:67)
+    at /home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/commands/query.js:86:16
+    at process.processTicksAndRejections (node:internal/process/task_queues:77:11)
+
+Node.js v20.17.0
+Database Insert Error: Error: Unknown column 'spekaer' in 'field list'
+    at Packet.asError (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Query.execute (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/commands/command.js:29:26)
+    at Connection.handlePacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'spekaer' in 'field list'",
+  sql: "INSERT INTO events SET `invoice` = 80002, `name` = 'Azlan Asim', `email` = 'samreen.kazmi2015@gmail.com', `title` = 'Sss', `number` = '0321-9285220', `spekaer` = '', `eventType` = 'Nikah', `location` = 'Aza Khana Zainab sa', `discount` = '', `ref` = '', `address` = 'Street 1, City', `cnic` = '42201-4065708-3', `date` = '22-02-2025', `created` = 'superadmin', `start` = '', `end` = '', `payment1` = 0, `payment2` = 0, `payment3` = 0, `payment4` = 0, `paymentMethod1` = '', `paymentMethod2` = '', `paymentMethod3` = '', `paymentMethod4` = '', `paymentType1` = '', `paymentType2` = '', `paymentType3` = '', `paymentType4` = '', `speaker` = '', `people` = '100', `amount` = '30000.00', `reason` = '', `paid` = 0"
+}
+Database Insert Error: Error: Unknown column 'spekaer' in 'field list'
+    at Packet.asError (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Query.execute (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/commands/command.js:29:26)
+    at Connection.handlePacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'spekaer' in 'field list'",
+  sql: "INSERT INTO events SET `invoice` = 80002, `name` = 'Azlan Asim', `email` = 'samreen.kazmi2015@gmail.com', `title` = 'Sss', `number` = '0321-9285220', `spekaer` = '', `eventType` = 'Nikah', `location` = 'Aza Khana Zainab sa', `discount` = '', `ref` = '', `address` = 'Street 1, City', `cnic` = '42201-4065708-3', `date` = '22-02-2025', `created` = 'superadmin', `start` = '', `end` = '', `payment1` = 0, `payment2` = 0, `payment3` = 0, `payment4` = 0, `paymentMethod1` = '', `paymentMethod2` = '', `paymentMethod3` = '', `paymentMethod4` = '', `paymentType1` = '', `paymentType2` = '', `paymentType3` = '', `paymentType4` = '', `speaker` = '', `people` = '100', `amount` = '30000.00', `reason` = '', `paid` = 0"
+}
+Database Insert Error: Error: Unknown column 'spekaer' in 'field list'
+    at Packet.asError (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Query.execute (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/commands/command.js:29:26)
+    at Connection.handlePacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'spekaer' in 'field list'",
+  sql: "INSERT INTO events SET `invoice` = 80002, `name` = 'Azlan Asim', `email` = 'samreen.kazmi2015@gmail.com', `title` = 'Sss', `number` = '0321-9285220', `spekaer` = '', `eventType` = 'Nikah', `location` = 'Aza Khana Zainab sa', `discount` = '', `ref` = '', `address` = 'Street 1, City', `cnic` = '42201-4065708-3', `date` = '22-02-2025', `created` = 'superadmin', `start` = '', `end` = '', `payment1` = 0, `payment2` = 0, `payment3` = 0, `payment4` = 0, `paymentMethod1` = '', `paymentMethod2` = '', `paymentMethod3` = '', `paymentMethod4` = '', `paymentType1` = '', `paymentType2` = '', `paymentType3` = '', `paymentType4` = '', `speaker` = '', `people` = '100', `amount` = '30000.00', `reason` = '', `paid` = 0"
+}
+Database Insert Error: Error: Unknown column 'spekaer' in 'field list'
+    at Packet.asError (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Query.execute (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/commands/command.js:29:26)
+    at Connection.handlePacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'spekaer' in 'field list'",
+  sql: "INSERT INTO events SET `invoice` = 80002, `name` = 'Azlan Asim', `email` = 'samreen.kazmi2015@gmail.com', `title` = 'Sss', `number` = '0321-9285220', `spekaer` = '', `eventType` = 'Nikah', `location` = 'Aza Khana Zainab sa', `discount` = '', `ref` = '', `address` = 'Street 1, City', `cnic` = '42201-4065708-3', `date` = '22-02-2025', `created` = 'superadmin', `start` = '', `end` = '', `payment1` = 0, `payment2` = 0, `payment3` = 0, `payment4` = 0, `paymentMethod1` = '', `paymentMethod2` = '', `paymentMethod3` = '', `paymentMethod4` = '', `paymentType1` = '', `paymentType2` = '', `paymentType3` = '', `paymentType4` = '', `speaker` = '', `people` = '100', `amount` = '30000.00', `reason` = '', `paid` = 0"
+}
+Database Insert Error: Error: Unknown column 'spekaer' in 'field list'
+    at Packet.asError (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Query.execute (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/commands/command.js:29:26)
+    at Connection.handlePacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'spekaer' in 'field list'",
+  sql: "INSERT INTO events SET `invoice` = 80002, `name` = 'Azlan Asim', `email` = 'samreen.kazmi2015@gmail.com', `title` = 'Sss', `number` = '0321-9285220', `spekaer` = '', `eventType` = 'Nikah', `location` = 'Aza Khana Zainab sa', `discount` = '', `ref` = '', `address` = 'Street 1, City', `cnic` = '42201-4065708-3', `date` = '22-02-2025', `created` = 'superadmin', `start` = '', `end` = '', `payment1` = 0, `payment2` = 0, `payment3` = 0, `payment4` = 0, `paymentMethod1` = '', `paymentMethod2` = '', `paymentMethod3` = '', `paymentMethod4` = '', `paymentType1` = '', `paymentType2` = '', `paymentType3` = '', `paymentType4` = '', `speaker` = '', `people` = '100', `amount` = '30000.00', `reason` = '', `paid` = 0"
+}
+Database Insert Error: Error: Unknown column 'spekaer' in 'field list'
+    at Packet.asError (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Query.execute (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/commands/command.js:29:26)
+    at Connection.handlePacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'spekaer' in 'field list'",
+  sql: "INSERT INTO events SET `invoice` = 80002, `name` = 'Azlan Asim', `email` = 'samreen.kazmi2015@gmail.com', `title` = 'Sss', `number` = '0321-9285220', `spekaer` = '', `eventType` = 'Nikah', `location` = 'Aza Khana Zainab sa', `discount` = '', `ref` = '', `address` = 'Street 1, City', `cnic` = '42201-4065708-3', `date` = '22-02-2025', `created` = 'superadmin', `start` = '', `end` = '', `payment1` = 0, `payment2` = 0, `payment3` = 0, `payment4` = 0, `paymentMethod1` = '', `paymentMethod2` = '', `paymentMethod3` = '', `paymentMethod4` = '', `paymentType1` = '', `paymentType2` = '', `paymentType3` = '', `paymentType4` = '', `speaker` = '', `people` = '100', `amount` = '30000.00', `reason` = '', `paid` = 0"
+}
+Database Insert Error: Error: Unknown column 'created' in 'field list'
+    at Packet.asError (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Query.execute (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/commands/command.js:29:26)
+    at Connection.handlePacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'created' in 'field list'",
+  sql: "INSERT INTO events SET `invoice` = 80002, `name` = 'Azlan Asim', `email` = 'mkaz9857@gmail.com', `title` = 'Xxx', `number` = '0321-9285220', `eventType` = 'Majlis-Big', `location` = 'Aza Khana Sakina', `discount` = '', `ref` = '', `address` = 'Street 1, City', `cnic` = '42201-4065708-3', `date` = '22-02-2025', `created` = 'superadmin', `start` = '', `end` = '', `payment1` = 0, `payment2` = 0, `payment3` = 0, `payment4` = 0, `paymentMethod1` = '', `paymentMethod2` = '', `paymentMethod3` = '', `paymentMethod4` = '', `paymentType1` = '', `paymentType2` = '', `paymentType3` = '', `paymentType4` = '', `speaker` = 'Xxcc', `people` = '100', `amount` = '23999999999851000.00', `reason` = '', `paid` = 0"
+}
+Database Insert Error: Error: Unknown column 'created' in 'field list'
+    at Packet.asError (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Query.execute (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/commands/command.js:29:26)
+    at Connection.handlePacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'created' in 'field list'",
+  sql: "INSERT INTO events SET `invoice` = 80002, `name` = 'Azlan Asim', `email` = 'mkaz9857@gmail.com', `title` = 'Xxx', `number` = '0321-9285220', `eventType` = 'Majlis-Big', `location` = 'Aza Khana Sakina', `discount` = '', `ref` = '', `address` = 'Street 1, City', `cnic` = '42201-4065708-3', `date` = '22-02-2025', `created` = 'superadmin', `start` = '', `end` = '', `payment1` = 0, `payment2` = 0, `payment3` = 0, `payment4` = 0, `paymentMethod1` = '', `paymentMethod2` = '', `paymentMethod3` = '', `paymentMethod4` = '', `paymentType1` = '', `paymentType2` = '', `paymentType3` = '', `paymentType4` = '', `speaker` = 'Xxcc', `people` = '100', `amount` = '23999999999851000.00', `reason` = '', `paid` = 0"
+}
+Database Insert Error: Error: Unknown column 'created' in 'field list'
+    at Packet.asError (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packets/packet.js:740:17)
+    at Query.execute (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/commands/command.js:29:26)
+    at Connection.handlePacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:475:34)
+    at PacketParser.onPacket (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:93:12)
+    at PacketParser.executeStart (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/packet_parser.js:75:16)
+    at Socket.<anonymous> (/home/quanticsols/nodevenv/bookingbackend/20/lib/node_modules/mysql2/lib/base/connection.js:100:25)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5) {
+  code: 'ER_BAD_FIELD_ERROR',
+  errno: 1054,
+  sqlState: '42S22',
+  sqlMessage: "Unknown column 'created' in 'field list'",
+  sql: "INSERT INTO events SET `invoice` = 80002, `name` = 'Azlan Asim', `email` = 'mkaz9857@gmail.com', `title` = 'Xxx', `number` = '0321-9285220', `eventType` = 'Majlis-Big', `location` = 'Aza Khana Sakina', `discount` = '', `ref` = '', `address` = 'Street 1, City', `cnic` = '42201-4065708-3', `date` = '22-02-2025', `created` = 'superadmin', `start` = '', `end` = '', `payment1` = 0, `payment2` = 0, `payment3` = 0, `payment4` = 0, `paymentMethod1` = '', `paymentMethod2` = '', `paymentMethod3` = '', `paymentMethod4` = '', `paymentType1` = '', `paymentType2` = '', `paymentType3` = '', `paymentType4` = '', `speaker` = 'Xxcc', `people` = '100', `amount` = '23999999999851000.00', `reason` = '', `paid` = 0"
+}
+/home/quanticsols/bookingbackend/routes/events.js:91
+  db.query("SELECT * FROM events ORDER BY invoice DESC;", err, results) => {
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: Malformed arrow function parameter list
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:7:16)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+
+Node.js v20.17.0
+/home/quanticsols/bookingbackend/routes/events.js:91
+  db.query("SELECT * FROM events ORDER BY invoice DESC;", err, results) => {
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: Malformed arrow function parameter list
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:7:16)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'express'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:1:17)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module 'express'
+Require stack:
+- /home/quanticsols/bookingbackend/app.js
+- /usr/local/lsws/fcgi-bin/lsnode.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/quanticsols/bookingbackend/app.js:1:17)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/home/quanticsols/bookingbackend/app.js',
+    '/usr/local/lsws/fcgi-bin/lsnode.js'
+  ]
+}
+
+Node.js v20.17.0
